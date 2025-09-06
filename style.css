@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Federant&family=Mozilla+Headline:wght@200..700&family=Oswald:wght@200..700&family=Playwrite+PL:wght@100..400&display=swap');
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root{
+            --bg1: rgb(37, 34, 34);
+            --bg2: rgb(68, 60, 60);
+        }
+        body{
+            background-color: var(--bg1);
+        }
+        .container{
+            border: 2px solid black;
+            width: 800px;
+            height:700px;
+            margin: 60px auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 3em;
+            background-color: var(--bg2);
+            border-radius: 15px;
+            box-shadow: 0 0 10px 15px var(--bg2);
+        }
+        h1{
+            margin: 10px;
+            text-align: center;
+            font-size: 4em;
+            font-family: 'Federant';
+            background: linear-gradient(45deg, yellow,rgb(164, 164, 244));
+            background-clip: text;
+            color: transparent;
+        }
+        h3{
+            text-align: center;
+            font-size: 2.2em;
+            font-family: 'Mozilla Headline';
+            background: linear-gradient(45deg, rgb(146, 117, 220),rgb(183, 29, 200));
+            background-clip: text;
+            color: transparent;
+        }
+        .select{
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .radio{
+            display: flex;
+            gap: 15px;
+        }
+        label{
+            font-size: 1.5em;
+            color: white;
+            opacity: 0.8;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        .inputs{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            padding: 7px;
+        }
+        .inputs input{
+            padding: 10px;
+            font-size: 13px;
+            text-align: center;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+        .buttons{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        button{
+            padding: 8px;
+            font-size: 13px;
+            background-color: lightgreen;
+            border: none;
+            border-radius: 10px;
+            transition: all 0.3s ease-in-out;
+            font-weight: 700;
+        }
+        button:hover{
+            cursor: pointer;
+            transform: scale(1.2);
+        }
+        .result{
+            background-color: rgb(232, 200, 200);
+            height: 100px;
+            width: 600px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2em;
+            color: white;
+        }
+        @media (min-width: 320px) and (max-width: 767px){
+            .container{
+                width: 400px;
+                height: auto;
+                gap: 2em;
+                margin: 30px auto;
+            }
+            h1{
+                font-size: 2em;
+            }
+            h3{
+                font-size: 1.4em;
+            }
+            .select{
+                gap: 3px;
+            }
+            .radio{
+                gap: 10px;
+            }
+            label{
+                font-size: 1em;
+                text-align: center;
+            }
+            .inputs{
+                gap: 4px;
+                padding: 1px;
+            }
+            .inputs input{
+                padding: 6px;
+                font-size: 10px;
+            }
+            button{
+                padding: 6px;
+                font-size: 10px;
+            }
+            .result{
+                width: 200px;
+                height: 60px;
+                margin-bottom: 10px;
+            }
+        }

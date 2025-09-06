@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI CALCULATOR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>BMI CALCULATOR</h1>
+        <div class="select">
+            <h3>Weight</h3>
+            <div class="radio">
+                <input type="radio" name="weight" id="kg"><label for="kg">Kilogram</label>
+                <input type="radio" name="weight" id="lbs"><label for="lbs">Pounds</label>
+            </div>
+        </div>
+        <div class="select">
+            <h3>Height</h3>
+            <div class="radio">
+                <input type="radio" name="height" id="cm"><label for="cm">Centimeter</label>    
+                <input type="radio" name="height" id="inc"><label for="inches">Inches</label>
+            </div>
+        </div>
+        <div class="inputs">
+            <input type="text" placeholder="Enter Weight" id="wt">
+            <input type="text" placeholder="Enter Height" id="ht">
+        </div>
+        <div class="buttons">
+            <button id="calc">Calculate BMI</button>
+            <button id="res">Reset</button>
+        </div>
+        <div class="result">
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
